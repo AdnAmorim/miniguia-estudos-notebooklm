@@ -134,14 +134,13 @@ dados devem ser armazenados na mesma memória do computador em formato binário,
 
 
 C
-Cartões Perfurados: Cartões com furos em locais específicos usados para controlar máquinas (como o tear de Jacquard) ou para entrada e armazenamento de dados em computadores antigos (como o ENIAC e as máquinas de Hollerith)
-.
-Circuitos Integrados: Componentes que marcaram a terceira geração de computadores (1964-1970), permitindo maior compactação do hardware, redução de custos e o início do uso de sistemas operacionais avançados
-.
-Computação em Nuvem (Cloud Computing): Tecnologia que permite o armazenamento e acesso remoto a dados e aplicativos através da internet, tornando a computação onipresente em diferentes dispositivos
-.
-Computador Pessoal (PC): Microcomputador de baixo custo projetado para uso individual, que se popularizou na década de 1970 com máquinas como o Altair 8800 e o Apple II
-.
+Cartões Perfurados: Cartões com furos em locais específicos usados para controlar máquinas (como o tear de Jacquard) ou para entrada e armazenamento de dados em computadores antigos (como o ENIAC e as máquinas de Hollerith).
+
+Circuitos Integrados: Componentes que marcaram a terceira geração de computadores (1964-1970), permitindo maior compactação do hardware, redução de custos e o início do uso de sistemas operacionais avançados.
+
+Computação em Nuvem (Cloud Computing): Tecnologia que permite o armazenamento e acesso remoto a dados e aplicativos através da internet, tornando a computação onipresente em diferentes dispositivos.
+
+Computador Pessoal (PC): Microcomputador de baixo custo projetado para uso individual, que se popularizou na década de 1970 com máquinas como o Altair 8800 e o Apple II.
 
 
 
